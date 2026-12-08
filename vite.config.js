@@ -4,5 +4,5 @@ import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  base: "/lms-corporate-training/",
+  base: "/lms-react-styling-1/",
 });
